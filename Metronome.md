@@ -2,7 +2,7 @@ Play a Metronome sound
 **bpm** Beats per minute (absolute or used to set tempo for rhythm)  
 **beats**  only used with rhythm, number of sub beats  
 **loops**  only used with rhythm, number of times to loop the rhythm  
-**rhythm**  rhythm in sub beats 
+**rhythm**  rhythm in sub beats  
 If bpm=60 and beats=4, we have 1 bar per second with 4 beats per bar, so a beat every 0.25 seconds  
 If rhythm="1,5,9,13" we get 4 clicks once per second  
 If rhythm="1,3,5,7,9,11,13" we get 7 clicks once every half second  
