@@ -2,5 +2,13 @@ Node containing a single page from the tease
 **id** page name  
 ```
 <Page id="start">  
-  <Text>
+  <Metronome/>  
+  <Image/>  
+  <Audio/>  
+  <Video/>  
+  <Delay/>  
+  <Button/>  
+  <Text/>  
+  <javascript/>  
+</Page>  
 ```
