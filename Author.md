@@ -1,8 +1,8 @@
 Author Information
-`  <Author id="">  
-    <Name>Fred Bloggs</Name>  
-    <Url></Url>  
-  </Author>`
+`  <Author id="">`  
+`    <Name>Fred Bloggs</Name>`  
+`    <Url></Url>`  
+`  </Author>`
 
 
 
