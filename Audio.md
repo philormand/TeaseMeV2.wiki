@@ -9,6 +9,7 @@ sub1/kate*.mp3  would choose one mp3 file that started with kate in the sub-dire
 **start-at** time within the file to start at (hh:mm:ss)  
 **stop-at** time within the file to stop at (hh:mm:ss)  
 **target** page to go to when the audio finishes  
+**loops** number of times to repeat the audio  
 **onTriggered** javascript function to run when the audio finishes  
 
 ```
