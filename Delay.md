@@ -23,7 +23,7 @@ _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)
 <Button target="Saved" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
 ```
 
-### Add a delay with Javascript
+### Add a delay using Javascript
 ```
 overRide.setDelay("target", "10", "15", "style", "", "", "onTriggered");
 ```
