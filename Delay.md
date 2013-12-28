@@ -30,6 +30,15 @@ _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)
 ```
 
 ### Add a Delay using Javascript
+
+_overRide.setDelay(String target, String delay, String startWith, String style, String set, String unSet, String jScript)_
+
 ```
-overRide.setDelay("target", "10", "15", "style", "", "", "onTriggered");
+<javascript>
+   <![CDATA[
+      function pageLoad() {
+         overRide.setDelay("page2", "10", "20", "hidden", "", "", "advanceTask()");
+      }
+   ]]>
+</javascript>
 ```
