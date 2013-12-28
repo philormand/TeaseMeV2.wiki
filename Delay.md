@@ -13,7 +13,7 @@ use _0_ to set a hidden page with a zero length delay
 
 ### optional attributes
 
-**style** of Delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)  
+**style** of delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)  
 **start-with** starts the delay with a specific number of seconds without changing the length  
 **onTriggered** javascript function to run when delay reaches zero  
 ```
