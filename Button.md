@@ -1,6 +1,6 @@
 Adds a button on a page. Multiple buttons are allowed on a page.   
 
-## Mandatory Attributes
+### Mandatory Attributes
 
 **target** page to go to when the button is clicked   
 use _prefix(min..max)_ to go to a random page  
