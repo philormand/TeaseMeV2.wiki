@@ -2,7 +2,7 @@ Adds a delay (= countdown) to a page. Only one active delay on a page is allowed
 
 ### mandatory attributes
 
-**seconds** to set the length of a delay in seconds   
+**seconds** sets the length of a delay in seconds   
 use _(min..max)_ to set a random delay length between  
 use _0_ to set a hidden page with a zero length delay   
 **target** page to go to when the delay reaches zero  
