@@ -35,5 +35,5 @@ Welcome to the TeaseMeV2 wiki!
 - supports multiple flags in set/unset (e.g. set="A,B")
 - supports multiple flags in if-set/if-not-set: e.g. "A+B" (A AND B), "A|B" (A OR B)
 
-**Features from TeaseMeV1 _not_ supported in TeaseMeV2 **
+**Features from TeaseMeV1** _not_ **supported in TeaseMeV2** 
 - import milovana flashteases and htmlteases
