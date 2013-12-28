@@ -1,10 +1,10 @@
-Adds a delay (countdown) to a page. Only one active delay on a page is allowed.     
+Adds a Delay (=countdown) to a page. Only one active Delay on a page is allowed.     
 
 ### Mandatory Attributes
 
-**seconds** to set the length of a delay in seconds   
-use _(min..max)_ to set a random delay length between  
-**target** page to go to when the delay reaches zero  
+**seconds** to set the length of a Delay in seconds   
+use _(min..max)_ to set a random Delay length between  
+**target** page to go to when the Delay reaches zero  
 use _prefix(min..max)_ to go to a random page   
 ```
 <Delay seconds="(5..10)" target="page(2..10)" />	  
@@ -12,7 +12,7 @@ use _prefix(min..max)_ to go to a random page
 
 ### Optional Attributes
 
-**style** of delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)  
+**style** of Delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)  
 **set** or **unset** flags (multiple flags seperated with ,)  
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
@@ -23,7 +23,7 @@ _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)
 <Button target="Saved" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
 ```
 
-### Add a delay using Javascript
+### Add a Delay using Javascript
 ```
 overRide.setDelay("target", "10", "15", "style", "", "", "onTriggered");
 ```
