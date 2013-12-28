@@ -1,10 +1,10 @@
-Adds a Delay (=countdown) to a page. Only one active Delay on a page is allowed.     
+Adds a delay (= countdown) to a page. Only one active delay on a page is allowed.     
 
 ### Mandatory Attributes
 
-**seconds** to set the length of a Delay in seconds   
-use _(min..max)_ to set a random Delay length between  
-**target** page to go to when the Delay reaches zero  
+**seconds** to set the length of a delay in seconds   
+use _(min..max)_ to set a random delay length between  
+**target** page to go to when the delay reaches zero  
 use _prefix(min..max)_ to go to a random page   
 ```
 <Delay seconds="(5..10)" target="page(2..10)" />	  
