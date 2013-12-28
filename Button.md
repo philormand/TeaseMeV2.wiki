@@ -10,12 +10,13 @@ use _prefix(min..max)_ to go to a random page
 
 ### Optional Attributes
 
+**style** of delay: _normal_ (default), _secret _(question marks) or _hidden_ (invisible)
 **set** or **unset** flags (multiple flags seperated with ,)  
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
 _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)   
-**onclick** javascript function to run when button is clicked  
+**onTriggered** javascript function to run when button is clicked  
 
 ```
-<Button target="Saved" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
+<Delay target="Saved" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
 ```
