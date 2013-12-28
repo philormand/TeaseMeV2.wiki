@@ -5,7 +5,7 @@ Adds a delay (= countdown) to a page. Only one active delay on a page is allowed
 **target** page to go to when the delay reaches zero  
 use _prefix(min..max)_ to go to a random page   
 **seconds** sets the length of a delay in seconds   
-use _(min..max)_ to set a random delay length between  
+use _(min..max)_ to set a random delay length   
 use _0_ to set a hidden page with a zero length delay   
 ```
 <Delay target="page(2..10)" seconds="0" />	  
