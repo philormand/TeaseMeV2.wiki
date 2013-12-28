@@ -1,4 +1,4 @@
-Adds a button on a page. Multiple buttons are allowed on a page.   
+Adds a button on a page. Multiple buttons  on a single page are allowed.     
 
 ### Mandatory Attributes
 
