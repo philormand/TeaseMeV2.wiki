@@ -10,7 +10,7 @@ use _prefix(min..max)_ to go to a random page
 
 ### Optional Attributes
 
-**style** of delay: _normal_ (default), _secret _(question marks) or _hidden_ (invisible)
+**style** of delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)
 **set** or **unset** flags (multiple flags seperated with ,)  
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
