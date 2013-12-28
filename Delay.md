@@ -1,0 +1,23 @@
+Adds a delay (countdown) to a page. Only one active delay on a page is allowed.     
+
+### Mandatory Attributes
+
+**seconds** to set the length of a delay in seconds   
+use _(min..max)_ to set a random delay length between  
+**target** page to go to when the delay reaches zero  
+use _prefix(min..max)_ to go to a random page   
+```
+<Delay seconds="(5..10)" target="page(2..10)" />	  
+```
+
+### Optional Attributes
+
+**set** or **unset** flags (multiple flags seperated with ,)  
+**if-set** button is only shown if the flags listed have been set   
+**if-not-set** button is only shown if the flags listed have not been set  
+_"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)   
+**onclick** javascript function to run when button is clicked  
+
+```
+<Button target="Saved" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
+```
