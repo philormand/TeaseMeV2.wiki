@@ -39,6 +39,8 @@ _overRide.setDelay(String target, String delay, String startWith, String style, 
       function pageLoad() {
          overRide.setDelay("page2", "10", "20", "hidden", "", "", "advanceTask()");
       }
+      function advanceTask() {
+      }
    ]]>
 </javascript>
 ```
