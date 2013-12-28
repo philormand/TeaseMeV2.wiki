@@ -29,7 +29,7 @@ _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)
 <Delay seconds="(5..25)" target="page2" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6" />
 ```
 
-### Add a Delay using Javascript
+### Add a delay using javascript
 
 _overRide.setDelay(String target, String delay, String startWith, String style, String set, String unSet, String jScript)_
 
