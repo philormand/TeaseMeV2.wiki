@@ -1,6 +1,6 @@
 Shows a clickable button   
 **target** page to go to when the video finishes  
-use _prefix(min..max)_ to go to a random page
+use _prefix(min..max)_ to go to a random page   
 **if-set** will only play if the flags listed have been set   
 **if-not-set** will only play if the flags listed have not been set  
 **onclick** javascript function to run when button is clicked  
