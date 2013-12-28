@@ -10,7 +10,7 @@ use _prefix(min..max)_ to go to a random page
 
 ### Optional Attributes
 
-**set** or **unset** flags (multiple flags seperated with ,)
+**set** or **unset** flags (multiple flags seperated with ,)  
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
 _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2) 
