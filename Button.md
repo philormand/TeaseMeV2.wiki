@@ -6,5 +6,5 @@ use _prefix(min..max)_ to go to a random page
 **onclick** javascript function to run when button is clicked  
 
 ```
-      <Button target="page(2..10)" onclick="ButtonClicked()" if-set="flag1+flag2" if-not-set="flag3"/>
+      <Button target="page(2..10)" onclick="save()" if-set="flag1+flag2" if-not-set="flag3"/>Save</Button>
 ```
