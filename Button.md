@@ -1,5 +1,5 @@
 Adds a button on a page   
-**target** page to go to when the video finishes  
+**target** page to go to when the button is clicked 
 use _prefix(min..max)_ to go to a random page   
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
