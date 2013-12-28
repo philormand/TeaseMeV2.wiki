@@ -15,17 +15,18 @@ use _prefix(min..max)_ to go to a random page
 
 **style** of Delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)  
 **start-with** starts the delay with a specific number of seconds without changing the length  
+**onTriggered** javascript function to run when delay reaches zero  
 ```
-<Delay seconds="(5..10)" target="page2" style="normal" start-with="50" />
+<Delay seconds="(5..10)" target="page2" style="normal" start-with="50" onTriggered="advanceTask()" />
 ```
 **set** or **unset** flags (multiple flags seperated with ,)  
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
 _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)   
-**onTriggered** javascript function to run when delay reaches zero
+
 
 ```
-<Delay seconds="(5..25)" target="page2" onTriggered="advanceTask()"  set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6" />
+<Delay seconds="(5..25)" target="page2" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6" />
 ```
 
 ### Add a Delay using Javascript
