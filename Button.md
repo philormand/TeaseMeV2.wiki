@@ -1,4 +1,4 @@
-Add a button on a page   
+Adds a button on a page   
 **target** page to go to when the video finishes  
 use _prefix(min..max)_ to go to a random page   
 **if-set** button is only shown if the flags listed have been set   
