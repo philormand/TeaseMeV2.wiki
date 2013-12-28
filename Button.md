@@ -8,7 +8,7 @@ use _prefix(min..max)_ to go to a random page
       <Button target="page(2..10)">Continue</Button>
 ```
 
-### Optional attributes:
+### Optional Attributes
 
 **if-set** button is only shown if the flags listed have been set   
 **if-not-set** button is only shown if the flags listed have not been set  
