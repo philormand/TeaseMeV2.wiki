@@ -17,5 +17,5 @@ _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)
 **onclick** javascript function to run when button is clicked  
 
 ```
-<Button target="page(2..10)" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
+<Button target="Saved" onclick="save()" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6">Save</Button>
 ```
