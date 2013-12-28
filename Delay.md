@@ -1,6 +1,6 @@
 Adds a delay (= countdown) to a page. Only one active delay on a page is allowed.     
 
-### Mandatory Attributes
+### mandatory attributes
 
 **seconds** to set the length of a delay in seconds   
 use _(min..max)_ to set a random delay length between
@@ -11,7 +11,7 @@ use _prefix(min..max)_ to go to a random page
 <Delay seconds="0" target="page(2..10)" />	  
 ```
 
-### Optional Attributes
+### optional attributes
 
 **style** of Delay: _normal_ (default), _secret_ (question marks) or _hidden_ (invisible)  
 **start-with** starts the delay with a specific number of seconds without changing the length  
@@ -29,7 +29,7 @@ _"flag1+flag2"_ (flag1 AND flag2), _"flag1|flag2"_ (flag1 OR flag2)
 <Delay seconds="(5..25)" target="page2" set="flag1,flag2" unset="flag3", if-set="flag4+flag5" if-not-set="flag6" />
 ```
 
-### Add a delay using javascript
+### add a delay using javascript
 
 _overRide.setDelay(String target, String delay, String startWith, String style, String set, String unSet, String jScript)_
 
