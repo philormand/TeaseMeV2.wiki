@@ -26,5 +26,5 @@ Gets the page the script is being run for
 guideSettings.getCurrPage();  
 
 ### Previous Page
-Gets the page we were on before this one
+Gets the page we were on before this one  
 guideSettings.getPrevPage();  
