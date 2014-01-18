@@ -1,4 +1,5 @@
 # Standard Functions  
+This is a set of helper functions to make writing java script easier  
 
 ## canShow
 Test against the current flags  
