@@ -34,11 +34,13 @@ When the script has finished the values contained in scriptVars and the flags ar
 2014-01-18 14:42:58,206 INFO  Jscript - Ending Flags {[start, Page1a]}  
 
 ## Errors
-If your script causes an error it will be logged
+If your script causes an error it will be logged  
 2014-01-18 12:53:55,778 ERROR Jscript - JavaScriptError line 4 column 39 Source 			overRide.leftHtml = '<!DOCTYPE html> error unterminated string literal (script#4)  
 
 ## Adding your own logging
 You can write to the log file using the jscriptLog function from you own javascript  
 This is mainly used for debugging.  
+So  
 jscriptLog("Can show ? " + comonFunctions.canShow(guide.getFlags(), "start", "fluffy"));  
+Would write the following to the log  
 2014-01-18 12:06:28,564 INFO  Jscript - Can show ? false  
