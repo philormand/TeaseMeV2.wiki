@@ -1,0 +1,23 @@
+# Standard Functions  
+
+## canShow
+Test against the current flags  
+comonFunctions.canShow(guide.getFlags(), String ifSet, String ifNotSet);  
+Returns true or false (this is the code that is used  within guideme so ifset/ifnotset handle and/or conditions as they would in the xml)  
+ 
+## SetFlags
+## UnsetFlags
+Get and set flags  
+flagNames is a comma separated list e.g."page3,page5" or "page3"  
+comonFunctions.SetFlags(String flagNames, guide.getFlags());  
+comonFunctions.UnsetFlags(String flagNames, guide.getFlags());  
+
+## getRandom
+Random Numbers  
+comonFunctions.getRandom(String random)	 		
+(x..y) generates a random number between x and y  
+
+## getMilisecFromTime
+Converts a time as a string to miliseconds  
+comonFunctions.getMilisecFromTime(String iTime)	  
+hh:mm:ss to miliseconds  
