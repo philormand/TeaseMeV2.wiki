@@ -6,7 +6,7 @@ For every time a script / function is run there is some standard logging
 The chapter of the guide (chapters are not yet fully implemented)  
 The Page the script came from  
 The function being run  
-Whether this is a page load function. 
+Whether this is a page load function.  
 The javascript containing the function.  
 The values contained in scriptVars and the flags passed into the script.  
 The logs will look something like this  
