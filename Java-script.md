@@ -6,6 +6,6 @@
 [[comonFunctions|comonFunctions]]  
 [[example code|example code]]  
 # Other
-mediaDir Variable that contains the current guides media directory path  
-fileSeparator will be \ or / depending on whether the pc it is currently running on is windows or mac/linux.   
+**mediaDir** Variable that contains the current guides media directory path  
+**fileSeparator** will be \ or / depending on whether the pc it is currently running on is windows or mac/linux.   
 
