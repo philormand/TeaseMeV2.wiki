@@ -1,8 +1,8 @@
 [[Logging|Logging]]  
 [[scriptVars|scriptVars]]  
 [[overRide|overRide]]  
-[[guideSettings|guideSettings]]
-[[guide|guide]]
+[[guideSettings|guideSettings]]  
+[[guide|guide]]  
 [[comonFunctions|comonFunctions]]  
 [[example code|example code]]  
 # Other
