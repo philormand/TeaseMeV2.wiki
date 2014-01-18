@@ -20,3 +20,11 @@ guideSettings.setPref(String key, Double value)
 ### Values entered via an html form in the right pane  
 key is the name given the the html input tag, it will return the value the user entered.  
 guideSettings.getFormField(String key)  
+
+### Current Page
+Gets the page the script is being run for  
+guideSettings.getCurrPage();  
+
+### Previous Page
+Gets the page we were on before this one
+guideSettings.getPrevPage();  
