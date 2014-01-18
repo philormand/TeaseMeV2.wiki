@@ -5,16 +5,18 @@ Guide settings do not they remain in place if the tease is restarted
   
 Guide settings can also be a number or true / false (boolean) rather than just strings.  
   
-String Values  
+### String Values  
 guideSettings.getPref(String key)  
 guideSettings.setPref(String key, String value)  
   
-Boolean Values  
+### Boolean Values  
 guideSettings.isPref(String key)  
 guideSettings.setPref(String key, Boolean value)  
 
-Numeric Values  
+### Numeric Values  
 guideSettings.getPrefNumber(String key)  
 guideSettings.setPref(String key, Double value)  
 
-guideSettings.getFormField(String key)
+### Values entered via an html form in the right pane  
+key is the name given the the html input tag, it will return the value the user entered.  
+guideSettings.getFormField(String key)  
