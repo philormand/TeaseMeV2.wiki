@@ -13,7 +13,7 @@ guideSettings.addPref(String key, String value, String screenDesc)
   
 ### Boolean Values  
 guideSettings.isPref(String key)  
-guideSettings.setPref(String key, Boolean value) 
+guideSettings.setPref(String key, Boolean value)  
 guideSettings.addPref(String key, Boolean value, String screenDesc)   
   
 ### Numeric Values  
