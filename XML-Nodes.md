@@ -1,4 +1,4 @@
-[[Title|Title]]
+[[Title|Title]]  
 [[Author|Author]]  
 [[MediaDirectory|MediaDirectory]]  
 [[Settings|Settings]]  
