@@ -22,3 +22,11 @@ comonFunctions.getRandom(String random)
 Converts a time as a string to miliseconds  
 comonFunctions.getMilisecFromTime(String iTime)	  
 hh:mm:ss to miliseconds  
+  
+## getVersion
+Returns the version of guideme that is running.
+If you need a specific verion or more you can check here  
+comonFunctions.getVersion()	 		
+returns a string in the format n.n.n
+(The version when this was written would return "0.1.2")
+
