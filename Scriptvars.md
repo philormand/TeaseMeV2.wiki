@@ -47,5 +47,12 @@
 			
 			var booleanChecks = ["str1", "str2", "str3"];
 			scriptVars.put("vbooleanChecks", booleanChecks);
+			var vbooleanChecks = scriptVars.get("vbooleanChecks");
+			overRide.addButton(vbooleanChecks[0], vbooleanChecks[0],"", "", "", "");
+			overRide.addButton(vbooleanChecks[1], vbooleanChecks[1],"", "", "", "");
+			overRide.addButton(vbooleanChecks[2], vbooleanChecks[2],"", "", "", "");
+			var delayEnd = scriptVars.get("delayEnd");
+
+
 ```
 
