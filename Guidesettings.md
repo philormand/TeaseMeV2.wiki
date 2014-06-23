@@ -18,7 +18,7 @@ guideSettings.addPref(String key, Boolean value, String screenDesc)
 ```javascript
 //will work as it tests the value of the object returned
 if (userSettings.isPref("gay") == true )
-//will only test to see if an object is returned
+//will not work as it only tests to see if an object is returned not that it is true
 if (userSettings.isPref("gay"))
 ```
   
