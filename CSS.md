@@ -1,0 +1,1 @@
+Allows you to define global CSS that can be referenced in html within text
