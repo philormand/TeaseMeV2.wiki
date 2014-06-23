@@ -1,21 +1,25 @@
 ## Guide Preferences
 This allows you to store guide preferences.  
 ScriptVars get deleted if you do a restart from the menu.  
-Guide settings do not they remain in place if the tease is restarted  
+Guide settings remain in place if the tease is restarted  
+You can created a guide setting either using a pref node in the xml or using addpref in javascript
   
 Guide settings can also be a number or true / false (boolean) rather than just strings.  
   
 ### String Values  
 guideSettings.getPref(String key)  
-guideSettings.setPref(String key, String value)  
+guideSettings.setPref(String key, String value)
+guideSettings.addPref(String key, String value, String screenDesc)  
   
 ### Boolean Values  
 guideSettings.isPref(String key)  
-guideSettings.setPref(String key, Boolean value)  
+guideSettings.setPref(String key, Boolean value) 
+guideSettings.addPref(String key, Boolean value, String screenDesc)   
 
 ### Numeric Values  
 guideSettings.getPrefNumber(String key)  
 guideSettings.setPref(String key, Double value)  
+guideSettings.addPref(String key, Double value, String screenDesc)  
 
 ### Values entered via an html form in the right pane  
 key is the name given the the html input tag, it will return the value the user entered.  
