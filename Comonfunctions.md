@@ -58,3 +58,11 @@ var fileExists;
 fileExists = comonFunctions.fileExists("Models\\Hilda\\crissy-moran-unhappy-001.jpg");  
 // Returns Java Boolean  
 ```
+
+## directoryExists  
+Returns whether a directory exists
+```javascript
+var directoryExists;
+directoryExists = comonFunctions.directoryExists("Models\\Hilda");
+// Returns Java Boolean
+```
