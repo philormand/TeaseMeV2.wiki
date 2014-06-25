@@ -42,3 +42,11 @@ models = comonFunctions.ListSubFolders("Models");
 // Returns string ["Kate", "Sophia", "Emily", "Hilda"]  
 
 ```
+
+## GetRandomFile  
+Returns a random file
+```javascript
+var randomFile;  
+randomFile = comonFunctions.GetRandomFile("*.jpg", "Models\\Hilda");  
+// returns string e.g. Models\Hilda\crissy-moran-misc-037.jpg  
+```
