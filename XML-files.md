@@ -1,5 +1,6 @@
 From version 0.1.2 you can access and process xml files that are in the media directory
 
+So if we create a models.xml file
 ```xml
 <models>
 	<model>
@@ -52,7 +53,8 @@ From version 0.1.2 you can access and process xml files that are in the media di
 	</model>
 </models>
 ```
-
+We can access it using standard dot notation
+The following writes out the name category and hair colour of each model to the javascript log
 ```javascript
 var modelsxml;  
 modelsxml = comonFunctions.jsReadFile("models.xml");  
