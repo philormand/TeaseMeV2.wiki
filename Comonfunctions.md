@@ -30,3 +30,15 @@ comonFunctions.getVersion()
 returns a string in the format n.n.n
 (The version when this was written would return "0.1.2")
 
+## ListSubFolders  
+Returns a list of folders within the media directory  
+```javascript
+var media;  
+media = comonFunctions.ListSubFolders("");  
+// Returns string ["Models", "Tasks"]  
+
+var models;  
+models = comonFunctions.ListSubFolders("Models");  
+// Returns string ["Kate", "Sophia", "Emily", "Hilda"]  
+
+```
