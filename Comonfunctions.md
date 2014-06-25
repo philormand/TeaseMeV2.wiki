@@ -50,3 +50,11 @@ var randomFile;
 randomFile = comonFunctions.GetRandomFile("*.jpg", "Models\\Hilda");  
 // returns string e.g. Models\Hilda\crissy-moran-misc-037.jpg  
 ```
+
+## fileExists
+Returns whether a file exists
+```javascript
+var fileExists;  
+fileExists = comonFunctions.fileExists("Models\\Hilda\\crissy-moran-unhappy-001.jpg");  
+// Returns Java Boolean  
+```
