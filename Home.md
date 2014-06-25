@@ -2,6 +2,7 @@ Welcome to the TeaseMeV2 wiki!
 ### Content
 [[XML Nodes|XML Nodes]]  
 [[Java Script|Java Script]]
+[[Requested Enhancements|Requested Enhancements]]  
 ### Description
 **GuideMe** (TeaseMeV2) is the follow up to the popular TeaseMe viewer (TeaseMeV1).  
 GuideMe is Java based and uses VLC Media Player for audio and video.
