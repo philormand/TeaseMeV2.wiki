@@ -2,7 +2,7 @@
 This allows you to store guide preferences.  
 ScriptVars get deleted if you do a restart from the menu.  
 Guide settings remain in place if the tease is restarted  
-You can created a guide setting either using a pref node in the xml or using addpref in javascript
+You create a guide setting either using a **pref** node in the xml or using **addpref** in javascript
   
 Guide settings can also be a number or true / false (boolean) rather than just strings.  
   
