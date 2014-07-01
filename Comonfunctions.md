@@ -8,7 +8,7 @@ Returns true or false (this is the code that is used  within guideme so ifset/if
  
 ## SetFlags
 ## UnsetFlags
-Get and set flags  
+Set and unset flags  
 flagNames is a comma separated list e.g."page3,page5" or "page3"  
 comonFunctions.SetFlags(String flagNames, guide.getFlags());  
 comonFunctions.UnsetFlags(String flagNames, guide.getFlags());  
