@@ -5,7 +5,19 @@ This is a set of helper functions to make writing java script easier
 Test against the current flags  
 comonFunctions.canShow(guide.getFlags(), String ifSet, String ifNotSet);  
 Returns true or false (this is the code that is used  within guideme so ifset/ifnotset handle and/or conditions as they would in the xml)  
- 
+
+## dateDifference
+Get the difference between two dates in different units
+comonFunctions.dateDifference(String units, Date startdate, Date enddate);
+The units string can be "d", "h", "m" or "s" to get the difference in days, hours, minutes or seconds.
+The result is rounded down to the nearest whole number.
+If startdate and enddate are reversed the result will be negative.
+
+>         var then = new Date(Date.parse("Jan 1 2015 15:27:30"));
+>         var now = new Date();
+>         days = comonFunctions.dateDifference("d", then, now); // Number of days since January 1st
+>         days = comonFunctions.dateDifference("d", now, then); // Same as above but result will be negative
+
 ## SetFlags
 ## UnsetFlags
 Set and unset flags  
@@ -29,6 +41,9 @@ If you need a specific verion or more you can check here
 comonFunctions.getVersion()	 		
 returns a string in the format n.n.n
 (The version when this was written would return "0.1.2")
+
+## ListFiles
+Returns a list of the files in a folder
 
 ## ListSubFolders  
 Returns a list of folders within the media directory  
