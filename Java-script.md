@@ -3,7 +3,6 @@
 [[overRide|overRide]]  
 [[guideSettings|guideSettings]]  
 [[guide|guide]]  
-[[comonFunctions|comonFunctions]]  
 [[example code|example code]]  
 [[XML files|XML files]]  
 # Other
