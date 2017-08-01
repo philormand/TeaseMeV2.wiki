@@ -22,387 +22,387 @@ Gets the media directory of the guide
 String containing the Media Directory
   
 --
-###String getCss()
+### String getCss()
   
 Gets the custom CSS for the Guide
   
-####Returns  
+#### Returns  
 String containing the Guide CSS
   
 --
-###String getGlobaljScript()
+### String getGlobaljScript()
   
 Gets the Global Java Script for the Guide
   
-####Returns  
+#### Returns  
 String containing the Guide global Java Script
   
 --
-###String getPref(String key)
+### String getPref(String key)
   
 Gets a text guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
-####Returns  
+#### Returns  
 String containing the value currently stored
   
 --
-###void setPref(String key, String value)
+### void setPref(String key, String value)
   
 Sets an existing text guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
 String value : the value to store in that preference  
   
 --
-###void addPref(String key, String value, String screenDesc, int sortOrder)
+### void addPref(String key, String value, String screenDesc, int sortOrder)
   
 Adds a new text guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
 String value : the default value  
 String screenDesc : the text displayed on the screen in guide preferences  
 int sortOrder :   
   
 --
-###Boolean isPref(String key)
+### Boolean isPref(String key)
   
 Gets a true / false guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
-####Returns  
+#### Returns  
 Boolean containing the value currently stored
   
 --
-###void setPref(String key, Boolean value)
+### void setPref(String key, Boolean value)
   
 Sets an existing true / false guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
 Boolean value :   
-####Returns  
+#### Returns  
 void containing the new value to store
   
 --
-###void addPref(String key, Boolean value, String screenDesc, int sortOrder)
+### void addPref(String key, Boolean value, String screenDesc, int sortOrder)
   
 Adds a new true / false guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
 Boolean value : the default value  
 String screenDesc : the text displayed on the screen in guide preferences  
 int sortOrder :   
   
 --
-###Double getPrefNumber(String key)
+### Double getPrefNumber(String key)
   
 Gets a numeric guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
-####Returns  
+#### Returns  
 Double containing the value currently stored
   
 --
-###void setPref(String key, Double value)
+### void setPref(String key, Double value)
   
 Sets an existing numeric guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
 Double value :   
-####Returns  
+#### Returns  
 void containing the new value to store
   
 --
-###void addPref(String key, Double value, String screenDesc, int sortOrder)
+### void addPref(String key, Double value, String screenDesc, int sortOrder)
   
 Adds a new numeric guide preference
   
-####Parameters
+#### Parameters
 String key : the name of the preference  
 Double value : the default value  
 String screenDesc : the text displayed on the screen in guide preferences  
 int sortOrder :   
   
 --
-###String getFormField(String key)
+### String getFormField(String key)
   
 Gets the value of an html form field from either the left or right pane
   
-####Parameters
+#### Parameters
 String key : the value in the name attribute on the html input field in the form  
-####Returns  
+#### Returns  
 String containing the value the user entered in the field
   
 --
-###String getCurrPage()
+### String getCurrPage()
   
 Gets the current page name
   
-####Returns  
+#### Returns  
 String containing the name of the current page
   
 --
-###String getPrevPage()
+### String getPrevPage()
   
 Gets the previous page name
   
-####Returns  
+#### Returns  
 String containing the name of the page you just came from
   
 --
-###boolean canShow(String IifSet, String IifNotSet)
+### boolean canShow(String IifSet, String IifNotSet)
   
 Checks the current flags against a list of flags passed in
   
-####Parameters
+#### Parameters
 String IifSet : Flags in this list must have been set in the tease  
 String IifNotSet : Flags in this list must not be set  
-####Returns  
+#### Returns  
 boolean containing true if the set and unset flags match the current flags
   
 --
-###void setFlags(String flagNames)
+### void setFlags(String flagNames)
   
 Sets a list of flags
   
-####Parameters
+#### Parameters
 String flagNames : comma separated list of flags to set  
   
 --
-###void unsetFlags(String flagNames)
+### void unsetFlags(String flagNames)
   
 Clears a list of flags
   
-####Parameters
+#### Parameters
 String flagNames : comma separated list of flags to clear  
   
 --
-###boolean isSet(String flagNames)
+### boolean isSet(String flagNames)
   
 Checks if a list of flags is set
   
-####Parameters
+#### Parameters
 String flagNames : List of flags to check  
-####Returns  
+#### Returns  
 boolean containing true if all flags are set
   
 --
-###boolean isNotSet(String flagNames)
+### boolean isNotSet(String flagNames)
   
 Checks if a list of flags is not set
   
-####Parameters
+#### Parameters
 String flagNames : List of flags to check  
-####Returns  
+#### Returns  
 boolean containing true if none of the flags is set
   
 --
-###long dateDifference(String type, Object jsdate1, Object jsdate2)
+### long dateDifference(String type, Object jsdate1, Object jsdate2)
   
 Amount of time between 2 dates
   
-####Parameters
+#### Parameters
 String type : d,h,m or s to return days, hours, minutes or seconds  
 Object jsdate1 : (JavaScript date object) Date one (normally the earlier date)  
 Object jsdate2 : (JavaScript date object) Date two  
-####Returns  
+#### Returns  
 long containing a whole number of the type chosen, between the two dates
   
 --
-###int getRandom(String random)
+### int getRandom(String random)
   
 Gets a random number
   
-####Parameters
+#### Parameters
 String random : (nn..nn) so for a number between 5 and 20 (5..20)  
-####Returns  
+#### Returns  
 int containing random a whole number between the two values (inclusive of the two values)
   
 --
-###int getMilisecFromTime(String iTime)
+### int getMilisecFromTime(String iTime)
   
 Gets the number of milliseconds after midnight for a time.
   
-####Parameters
+#### Parameters
 String iTime : 00:00:00  (09:30:00 would give the number of milliseconds to 9:30am)  
-####Returns  
+#### Returns  
 int containing a whole number of milliseconds
   
 --
-###String getVersion()
+### String getVersion()
   
 Gets the version of GuideMe the user is running
   
-####Returns  
+#### Returns  
 String containing the version in the format n.n.n
   
 --
-###String listFiles(String FolderName)
+### String listFiles(String FolderName)
   
 Gets a comma separated list of files for a folder (directory)
   
-####Parameters
+#### Parameters
 String FolderName : name of the folder to find files in  
-####Returns  
+#### Returns  
 String containing a list of the files
   
 --
-###String listSubFolders(String FolderName)
+### String listSubFolders(String FolderName)
   
 Gets a comma separated list of sub folders for a folder
   
-####Parameters
+#### Parameters
 String FolderName : name of the folder to find sub folders in  
-####Returns  
+#### Returns  
 String containing a list of the folders
   
 --
-###String getRandomFile(String wildcard, String strSubDir)
+### String getRandomFile(String wildcard, String strSubDir)
   
 Gets a random file
   
-####Parameters
+#### Parameters
 String wildcard : a file pattern (a*.jpg will return a file starting with a and ending in .jpg)  
 String strSubDir : sub folder to use if any  
-####Returns  
+#### Returns  
 String containing the path and name of the file
   
 --
-###Boolean fileExists(String fileName)
+### Boolean fileExists(String fileName)
   
 Checks to see if a file exists
   
-####Parameters
+#### Parameters
 String fileName : name of file to check for  
-####Returns  
+#### Returns  
 Boolean containing true if the file exists
   
 --
-###Boolean directoryExists(String fileName)
+### Boolean directoryExists(String fileName)
   
 Checks if a folder exists
   
-####Parameters
+#### Parameters
 String fileName : folder to check for  
-####Returns  
+#### Returns  
 Boolean containing true if the folder exists
   
 --
-###void setClockText(String lblLeft)
+### void setClockText(String lblLeft)
   
 Sets the text where the clock is displayed
   
-####Parameters
+#### Parameters
 String lblLeft : text to over write the clock with  
   
 --
-###void setTitleText(String lblCentre)
+### void setTitleText(String lblCentre)
   
 Sets the text where the title / author are displayed
   
-####Parameters
+#### Parameters
 String lblCentre : text to over write the title  
   
 --
-###void setTimerText(String lblRight)
+### void setTimerText(String lblRight)
   
 Sets the text where the timer is usually displayed
   
-####Parameters
+#### Parameters
 String lblRight : text to over write the timer with  
   
 --
-###void setLeftHtml(String leftHtml)
+### void setLeftHtml(String leftHtml)
   
 Replaces the complete html in the left (Image) pane
   
-####Parameters
+#### Parameters
 String leftHtml : html to over write the current html  
   
 --
-###void setLeftBody(String leftBody, String overRideStyle)
+### void setLeftBody(String leftBody, String overRideStyle)
   
 Replaces the body section within the html on the left (Image) pane
   
-####Parameters
+#### Parameters
 String leftBody : html fragment to over write the current body contents  
 String overRideStyle : CSS to style the html (will use the default if this is blank)  
   
 --
-###void clearImage()
+### void clearImage()
   
 Clears the image in the left pane
   
   
 --
-###void setRightHtml(String brwsText, String overRideStyle)
+### void setRightHtml(String brwsText, String overRideStyle)
   
 Replaces the complete html in the right (text) pane
   
-####Parameters
+#### Parameters
 String brwsText : html to over write the current html  
 String overRideStyle : CSS to style the html (will use the default if this is blank)  
   
 --
-###void setRightBody(String brwsText, String overRideStyle)
+### void setRightBody(String brwsText, String overRideStyle)
   
 Replaces the body section within the html on the right (text) pane
   
-####Parameters
+#### Parameters
 String brwsText : html fragment to over write the current body contents  
 String overRideStyle : CSS to style the html (will use the default if this is blank)  
   
 --
-###String jsReadFile(String path)
+### String jsReadFile(String path)
   
 Reads the contents of a file into a string
   
-####Parameters
+#### Parameters
 String path : the path to the file  
-####Returns  
+#### Returns  
 String containing a string containing the contents of the file
   
 --
-###String[] jsReadFileArray(String fileName)
+### String[] jsReadFileArray(String fileName)
   
 Reads the contents of a file into an array of strings
  each line will be read into a new element into the array
   
-####Parameters
+#### Parameters
 String fileName : the path to the file  
-####Returns  
+#### Returns  
 String[] containing a string array containing the lines from the file
   
 --
-###void enableButton(String id)
+### void enableButton(String id)
   
 Enables a button on the screen
   
-####Parameters
+#### Parameters
 String id : the id set when the button was defined  
   
 --
-###void disableButton(String id)
+### void disableButton(String id)
   
 Disables a button on the screen
   
-####Parameters
+#### Parameters
 String id : the id set when the button was defined  
   
 --
-###void addTimer(String delay, String jScript, String imageId, String text, String set, String unSet, String id)
+### void addTimer(String delay, String jScript, String imageId, String text, String set, String unSet, String id)
   
 Adds a timer to change various aspects of the screen / run a javascript function
   
-####Parameters
+#### Parameters
 String delay : a time in seconds before the timer triggers  
 String jScript : a javascript function to run when the timer triggers  
 String imageId : the filename of the image to change to when the timer triggers  
@@ -412,43 +412,43 @@ String unSet : the flags to clear when the timer triggers
 String id : the identifier (name) of the new timer to manipulate the timer later  
   
 --
-###void resetTimer(String id, String delay)
+### void resetTimer(String id, String delay)
   
 Resets the count on a timer
   
-####Parameters
+#### Parameters
 String id : the id set when the timer was created  
 String delay : the time in seconds (from now) before the timer triggers  
   
 --
-###void updateJConsole(String logText)
+### void updateJConsole(String logText)
   
 Writes to the java script console in the debug window
  
  This also gets called by the jscriptLog function which will write to the log and the console
   
-####Parameters
+#### Parameters
 String logText : text to display in the debug window  
   
 --
-###boolean pageExists(String page)
+### boolean pageExists(String page)
   
 Checks to see if a page exists
   
-####Parameters
+#### Parameters
 String page : the page id to check for  
-####Returns  
+#### Returns  
 boolean containing true if the page exists
   
 --
-###String fixPath(String pathIn)
+### String fixPath(String pathIn)
   
 Corrects a path so it contains the correct directory separator
  
  \ for Windows
  / for Mac and Linux
   
-####Parameters
+#### Parameters
 String pathIn : the path to be corrected  
-####Returns  
+#### Returns  
 String containing the path with the correct separators
