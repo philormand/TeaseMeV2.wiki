@@ -1,24 +1,24 @@
-###String getTitle()
+### String getTitle()
   
 Gets the Title of the Guide
   
-####Returns  
+#### Returns  
 String containing the Guide Title
   
 --
-###String getAuthorName()
+### String getAuthorName()
   
 Gets the Author of the Guide
   
-####Returns  
+#### Returns  
 String containing the Author's Name
   
 --
-###String getMediaDirectory()
+### String getMediaDirectory()
   
 Gets the media directory of the guide
   
-####Returns  
+#### Returns  
 String containing the Media Directory
   
 --
