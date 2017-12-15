@@ -59,13 +59,13 @@ Add a delay / count down timer
 #### Parameters
 String target : the page to go to if the delay counts down to 0  
 String delay : the number of seconds for the delay
- 				Can be a range specify (n..n2) e.g. (5..10) for a random delay between 5 and 10 seconds  
+> Can be a range specify (n..n2) e.g. (5..10) for a random delay between 5 and 10 seconds  
 String startWith : Don't show the true value but start with a higher one
- 					e.g. setting this to 50 with a 5 second delay would show a count starting at 50 but would reach 0 while displaying 45 seconds to go  
+> e.g. setting this to 50 with a 5 second delay would show a count starting at 50 but would reach 0 while displaying 45 seconds to go  
 String style : Display style  
-N Normal display the count down timer  
-S Secret display ??:?? so user knows there is a timer  
-H Hidden don't display anything  
+> N Normal display the count down timer  
+> S Secret display ??:?? so user knows there is a timer  
+> H Hidden don't display anything  
 String set : the flags to set if the delay counts down to 0  
 String unSet : the flags to clear if delay counts down to 0  
 String jScript : the Java Script function to run if delay counts down to 0  
@@ -75,9 +75,9 @@ String jScript : the Java Script function to run if delay counts down to 0
 Play a video  
  
  id : 
-	File must be in the media directory (or subdirectory)  
- 	Wild cards can be used  
- 	e.g. kate/home*.*  would select a video in the sub directory kate with a file name starting with home  
+> File must be in the media directory (or subdirectory)  
+> Wild cards can be used  
+> e.g. kate/home*.*  would select a video in the sub directory kate with a file name starting with home  
  
  startAt : to start 90 seconds in use 00:01:30  
  stopAt : to stop at 95 seconds into the video 00:01:35  
@@ -97,9 +97,9 @@ String jscript : the Java Script function to run when the video stops
 Play an audio file
  
  id :
-   File must be in the media directory (or subdirectory)
- 	 Wild cards can be used
- 	 e.g. kate/home*.*  would select an audio file in the sub directory kate with a file name starting with home
+> File must be in the media directory (or subdirectory)
+>  Wild cards can be used
+>  e.g. kate/home*.*  would select an audio file in the sub directory kate with a file name starting with home
  
  startAt :  to start 90 seconds in 00:01:30
  stopAt :  to stop at 95 seconds into the video 00:01:35
@@ -120,17 +120,17 @@ String jscript : the Java Script function to run when the audio stops
 Play a metronome beat
 
  defaults for a simple beats per minute 
- bpm : the number of beats per minute 
- resolution : 4
- loops : 0 
- rhythm : ""
+ bpm : the number of beats per minute  
+ resolution : 4  
+ loops : 0  
+ rhythm : ""  
 
- For complex beat patterns you need to set bpm, resolution and rhythm
- If bpm=60 and beats=4, we have 1 bar per second with 4 beats per bar, so a beat every 0.25 seconds
- If rhythm="1,5,9,13" we get 4 clicks once per second
- If rhythm="1,3,5,7,9,11,13" we get 7 clicks once every half second
+ For complex beat patterns you need to set bpm, resolution and rhythm  
+ If bpm=60 and beats=4, we have 1 bar per second with 4 beats per bar, so a beat every 0.25 seconds  
+ If rhythm="1,5,9,13" we get 4 clicks once per second  
+ If rhythm="1,3,5,7,9,11,13" we get 7 clicks once every half second  
  
- bpm : can also be a range (30..60) will give a random BPM between 30 and 60
+ bpm : can also be a range (30..60) will give a random BPM between 30 and 60  
   
 #### Parameters
 String bpm : Beats per minute 60 will give one beat per second  
@@ -142,9 +142,9 @@ String rhythm : list of numbers to set the beat pattern
   
 Play a metronome beat
  
- bpm :
- Beats per minute, 60 will give one beat per second
- can also be a range (30..60) will give a random BPM between 30 and 60
+ bpm :  
+ Beats per minute, 60 will give one beat per second  
+ can also be a range (30..60) will give a random BPM between 30 and 60  
   
 ####Parameters
 String bpm : the number of beats  
@@ -158,11 +158,11 @@ String html : the Html to put in the right pane
   
 ### void setImage(String id)
   
-Sets the image to be displayed in the left pane
+Sets the image to be displayed in the left pane  
  
- File must be in the media directory (or subdirectory)
- Wild cards can be used
- e.g. kate/home*.*  would select an image in the sub directory kate with a file name starting with home
+ File must be in the media directory (or subdirectory)  
+ Wild cards can be used  
+ e.g. kate/home*.*  would select an image in the sub directory kate with a file name starting with home  
   
 #### Parameters
 String id : the file name for the image  
@@ -181,7 +181,7 @@ String page : the page to go to
   
 Will set the left pane to the html provided
  
- Instead of displaying an image the left pane it will display the html
+> Instead of displaying an image the left pane it will display the html specified  
   
 ####Parameters
 String leftHtml : the Html to be displayed in the left pane  
@@ -198,8 +198,8 @@ String rightCss : the CSS to use instead of the default
   
 Sets the content of the body node for the left pane
  
- Rather than over ride the whole html this can be used to set just the body
- This will function in exactly the same way as setting the right html
+ Rather than over ride the whole html this can be used to set just override the body  
+ This will function in exactly the same way as setting the right html  
   
 #### Parameters
 String leftBody : html to replace the contents of the body node  
