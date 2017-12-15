@@ -65,9 +65,7 @@ e.g. setting this to 50 with a 5 second delay would show a count starting at 50 
 String style : Display style  
 
     N Normal display the count down timer  
-
     S Secret display ??:?? so user knows there is a timer  
-
     H Hidden don't display anything  
 String set : the flags to set if the delay counts down to 0  
 String unSet : the flags to clear if delay counts down to 0  
