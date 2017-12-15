@@ -1,8 +1,8 @@
-###void addButton(String target, String text, String set, String unSet, String jScript, String image)
+### void addButton(String target, String text, String set, String unSet, String jScript, String image)
   
 Adds a button to the page
   
-####Parameters
+#### Parameters
 String target : the page to go to  
 String text : the text to display on the button  
 String set : the flags to set if the button is pressed  
