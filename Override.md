@@ -63,9 +63,9 @@ String delay : the number of seconds for the delay
 String startWith : Don't show the true value but start with a higher one
  					e.g. setting this to 50 with a 5 second delay would show a count starting at 50 but would reach 0 while displaying 45 seconds to go  
 String style : Display style
- 				N Normal display the count down timer
- 				S Secret display ??:?? so user knows there is a timer
- 				H Hidden don't display anything  
+> 	N Normal display the count down timer
+> 	S Secret display ??:?? so user knows there is a timer
+> 	H Hidden don't display anything  
 String set : the flags to set if the delay counts down to 0  
 String unSet : the flags to clear if delay counts down to 0  
 String jScript : the Java Script function to run if delay counts down to 0  
