@@ -10,7 +10,6 @@ String unSet : the flags to clear if the button is pressed
 String jScript : the Java Script function to run if the button is pressed  
 String image : the background image for the button  
   
---
 ### void addButton(String target, String text, String set, String unSet, String jScript, String image, String hotKey)
   
 Adds a button to the page
@@ -24,7 +23,6 @@ String jScript : the Java Script function to run if the button is pressed
 String image : the background image for the button  
 String hotKey : the hot key assigned to the button  
   
---
 ### void addButton(String target, String text, String set, String unSet, String jScript, String image, String hotKey, String sortOrder, boolean disabled, String id)
   
 Adds a button to the page
@@ -41,7 +39,6 @@ String sortOrder : the sort order value (used to sort the buttons)
 boolean disabled : the disabled state of the button (true to disable it)  
 String id : the id to use to manipulate the button from Java Script  
   
---
 ### void addTimer(String delay, String jScript, String imageId, String text, String set, String unSet, String id)
   
 Adds a timer to change various aspects of the screen / run a javascript function
@@ -55,7 +52,6 @@ String set : the flags to set when the timer triggers
 String unSet : the flags to clear when the timer triggers  
 String id :   
   
---
 ### void setDelay(String target, String delay, String startWith, String style, String set, String unSet, String jScript)
   
 Add a delay / count down timer
@@ -74,7 +70,6 @@ String set : the flags to set if the delay counts down to 0
 String unSet : the flags to clear if delay counts down to 0  
 String jScript : the Java Script function to run if delay counts down to 0  
   
---
 ### void setVideo(String id, String startAt, String stopAt, String target, String set, String unSet, String repeat, String jscript)
   
 Play a video
