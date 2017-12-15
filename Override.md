@@ -74,13 +74,13 @@ String jScript : the Java Script function to run if delay counts down to 0
   
 Play a video  
  
- id : 
-> File must be in the media directory (or subdirectory)  
-> Wild cards can be used  
-> e.g. kate/home*.*  would select a video in the sub directory kate with a file name starting with home  
- 
- startAt : to start 90 seconds in use 00:01:30  
- stopAt : to stop at 95 seconds into the video 00:01:35  
+id :  
+File must be in the media directory (or subdirectory)  
+Wild cards can be used  
+e.g. kate/home*.*  would select a video in the sub directory kate with a file name starting with home  
+
+startAt : to start 90 seconds in use 00:01:30  
+stopAt : to stop at 95 seconds into the video 00:01:35  
   
 #### Parameters
 String id : the file name for the video  
