@@ -62,25 +62,25 @@ String delay : the number of seconds for the delay
  				Can be a range specify (n..n2) e.g. (5..10) for a random delay between 5 and 10 seconds  
 String startWith : Don't show the true value but start with a higher one
  					e.g. setting this to 50 with a 5 second delay would show a count starting at 50 but would reach 0 while displaying 45 seconds to go  
-String style : Display style
-> 	N Normal display the count down timer
-> 	S Secret display ??:?? so user knows there is a timer
-> 	H Hidden don't display anything  
+String style : Display style  
+N Normal display the count down timer  
+S Secret display ??:?? so user knows there is a timer  
+H Hidden don't display anything  
 String set : the flags to set if the delay counts down to 0  
 String unSet : the flags to clear if delay counts down to 0  
 String jScript : the Java Script function to run if delay counts down to 0  
   
 ### void setVideo(String id, String startAt, String stopAt, String target, String set, String unSet, String repeat, String jscript)
   
-Play a video
+Play a video  
  
  id : 
-	File must be in the media directory (or subdirectory)
- 	Wild cards can be used
- 	e.g. kate/home*.*  would select a video in the sub directory kate with a file name starting with home
+	File must be in the media directory (or subdirectory)  
+ 	Wild cards can be used  
+ 	e.g. kate/home*.*  would select a video in the sub directory kate with a file name starting with home  
  
- startAt : to start 90 seconds in use 00:01:30
- stopAt : to stop at 95 seconds into the video 00:01:35
+ startAt : to start 90 seconds in use 00:01:30  
+ stopAt : to stop at 95 seconds into the video 00:01:35  
   
 #### Parameters
 String id : the file name for the video  
