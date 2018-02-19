@@ -121,7 +121,7 @@ Double value :
 void containing the new value to store
   
 ***
-###void addPref(String key, Double value, String screenDesc, int sortOrder)
+### void addPref(String key, Double value, String screenDesc, int sortOrder)
   
 Adds a new numeric guide preference
   
