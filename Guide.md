@@ -1,4 +1,6 @@
-###String getTitle()
+
+
+### String getTitle()
   
 Gets the Title of the Guide
   
