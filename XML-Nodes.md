@@ -155,6 +155,25 @@
 <tr><td>onTriggered</td><td>string</td><td>optional</td><td>Java Script function to call if the delay reaches zero</td></tr>
 </table>
 </td></tr></table>
+<table><tr><td><h1>LoadGuide</h1>
+<table><tr><th>Min</th><th>Max</th><th>Comment</th></tr>
+<tr><td>0</td><td>unbounded</td><td>Allows a different Guide to be loaded.
+You can specify a page to start at and the page in this guide to return to (when the guide is loaded next)
+You can run javascript in this page before you leave and also in the guide you are going to before it loads the target page.						
+						</td></tr></table>
+<h2>Attributes</h2>
+<table><tr><th>Name</th><th>Type</th><th>Use</th><th>Comment</th></tr>
+<tr><td>guidePath</td><td>string</td><td>required</td><td>Filename of the guide to load</td></tr>
+<tr><td>target</td><td>string</td><td>required</td><td>Page to load in the new guide</td></tr>
+<tr><td>return-target</td><td>string</td><td>required</td><td>Page to load in this Guide when you next load this guide</td></tr>
+<tr><td>if-set</td><td>string</td><td>optional</td><td>List of flags that must be set to load the new guide</td></tr>
+<tr><td>if-not-set</td><td>string</td><td>optional</td><td>List of flags that must not be set to load the new guide</td></tr>
+<tr><td>if-before</td><td>string</td><td>optional</td><td>Time of day (hh:mm) the guide will only be loaded before this time</td></tr>
+<tr><td>if-after</td><td>string</td><td>optional</td><td>Time of day (hh:mm) the guide will only be loaded after this time</td></tr>
+<tr><td>preScript</td><td>string</td><td>optional</td><td>Java Script function to call in this guide before leaving</td></tr>
+<tr><td>postScript</td><td>string</td><td>optional</td><td>Java Script function to call in the new guide</td></tr>
+</table>
+</td></tr></table>
 <table><tr><td><h1>Timer</h1>
 <table><tr><th>Min</th><th>Max</th><th>Comment</th></tr>
 <tr><td>0</td><td>unbounded</td><td>A timer which results in an action after a number of seconds (similar to a delay but designed to update the current page not go to a new one).  Text within the node will display in the right text pane</td></tr></table>
