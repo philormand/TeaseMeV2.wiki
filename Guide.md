@@ -4,11 +4,11 @@
   
 Gets the Title of the Guide
   
-####Returns  
+#### Returns  
 String containing the Guide Title
   
 --
-###String getAuthorName()
+### String getAuthorName()
   
 Gets the Author of the Guide
   
