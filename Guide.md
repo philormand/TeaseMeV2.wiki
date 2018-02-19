@@ -238,7 +238,7 @@ int intMax :
 int containing random a whole number between the two values (inclusive of the two values)
   
 ***
-###int getRandom(int intMax)
+### int getRandom(int intMax)
   
 Gets a random number
   
