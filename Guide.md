@@ -5,7 +5,8 @@ Gets the Title of the Guide
 #### Returns  
 String containing the Guide Title
   
-**
+***
+
 ### String getAuthorName()
   
 Gets the Author of the Guide
