@@ -108,6 +108,7 @@
 <tr><td>if-before</td><td>string</td><td>optional</td><td>Time of day (hh:mm) the audio will only be played before this time</td></tr>
 <tr><td>if-after</td><td>string</td><td>optional</td><td>Time of day (hh:mm) the audio will only be played after this time</td></tr>
 <tr><td>scriptvar</td><td>string</td><td>optional</td><td>Comma separated list to set script variables e.g.svar1=fred,svar2=5</td></tr>
+<tr><td>volume</td><td>string</td><td>optional</td><td>0 to 100 % of normal volume</td></tr>
 </table>
 </td></tr></table>
 <table><tr><td><h1>Button</h1>
