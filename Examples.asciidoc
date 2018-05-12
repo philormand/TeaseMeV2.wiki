@@ -80,4 +80,4 @@ would generate our desired rhythm
 If we get two beats close together when it loops, we can offset the start of the sequence so starting 5,17 would force a 4 sub beat pause (1 second) between loops
 
 
-This has kind of evolved whilst I was coding it rather than by design :whistle: . So if anyone wants to come up with a friendlier way of setting the rhythm I am open to suggestions.
+This has kind of evolved whilst I was coding it rather than by design . So if anyone wants to come up with a friendlier way of setting the rhythm I am open to suggestions.
