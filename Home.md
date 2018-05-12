@@ -3,6 +3,7 @@ Welcome to the TeaseMeV2 wiki!
 [[XML Nodes|XML Nodes]]  
 [[Java Script|Java Script]]  
 [[Requested Enhancements|Requested Enhancements]]  
+[[Examples|Examples]]
 [[Download|Download]]  
 ### Description
 **GuideMe** (TeaseMeV2) is the follow up to the popular TeaseMe viewer (TeaseMeV1).  
