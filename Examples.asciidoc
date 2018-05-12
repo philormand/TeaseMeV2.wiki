@@ -1,7 +1,6 @@
 Not for TeaseMe, but you can in GuideMe (which is backwardly compatible with TeaseMe so your current TeaseMe should work)
 
 Example below
-[code]
 <?xml version="1.0"?>
 <Tease scriptVersion="v0.1" id="">
   <Title>
@@ -37,7 +36,6 @@ Example below
 	</Page>
   </Pages>
 </Tease>
-[/code]
 
 Explanation of Rhythm
 the 4 inputs are
