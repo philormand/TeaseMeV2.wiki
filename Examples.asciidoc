@@ -1,41 +1,41 @@
 Not for TeaseMe, but you can in GuideMe (which is backwardly compatible with TeaseMe so your current TeaseMe should work)
 
 Example below
-<?xml version="1.0"?>
-<Tease scriptVersion="v0.1" id="">
-  <Title>
-  </Title>
-  <Url>
-  </Url>
-  <Author id="">
-    <Name>
-    </Name>
-    <Url>
-    </Url>
-  </Author>
-  <MediaDirectory>TempTest</MediaDirectory>
-  <Settings>
-    <AutoSetPageWhenSeen>false</AutoSetPageWhenSeen>
-  </Settings>
-  <Pages>
-    <Page id="start">
-      <Text>
-        <div>Metronome test</div>
-        <div>1 beat per second 16 beats</div>
-      </Text>
-	  <Metronome bpm="60" beats="4" loops="3" rhythm="1,5,9,13"/>
-      <Button target="Test2">Test 2</Button>
-	</Page>
-    <Page id="Test2">
-      <Text>
-        <div>Second test</div>
-        <div>2 beats per second 32 beats</div>
-      </Text>
-	  <Metronome bpm="120" beats="4" loops="7" rhythm="1,5,9,13"/>
-      <Button target="start">Start</Button>
-	</Page>
-  </Pages>
-</Tease>
+<?xml version="1.0"?> 
+<Tease scriptVersion="v0.1" id=""> 
+  <Title> 
+  </Title> 
+  <Url> 
+  </Url> 
+  <Author id=""> 
+    <Name> 
+    </Name> 
+    <Url> 
+    </Url> 
+  </Author> 
+  <MediaDirectory>TempTest</MediaDirectory> 
+  <Settings> 
+    <AutoSetPageWhenSeen>false</AutoSetPageWhenSeen> 
+  </Settings> 
+  <Pages> 
+    <Page id="start"> 
+      <Text> 
+        <div>Metronome test</div> 
+        <div>1 beat per second 16 beats</div> 
+      </Text> 
+	  <Metronome bpm="60" beats="4" loops="3" rhythm="1,5,9,13"/> 
+      <Button target="Test2">Test 2</Button> 
+	</Page> 
+    <Page id="Test2"> 
+      <Text> 
+        <div>Second test</div> 
+        <div>2 beats per second 32 beats</div> 
+      </Text> 
+	  <Metronome bpm="120" beats="4" loops="7" rhythm="1,5,9,13"/> 
+      <Button target="start">Start</Button> 
+	</Page> 
+  </Pages> 
+</Tease> 
 
 Explanation of Rhythm
 the 4 inputs are
