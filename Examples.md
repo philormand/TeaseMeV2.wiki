@@ -1,7 +1,6 @@
-Not for TeaseMe, but you can in GuideMe (which is backwardly compatible with TeaseMe so your current TeaseMe should work)
+# Metronome
 
-Example below
-<?xml version="1.0"?>
+```<?xml version="1.0"?>  
 <Tease scriptVersion="v0.1" id="">  
   <Title>  
   </Title>  
@@ -36,8 +35,10 @@ Example below
 	</Page> 
   </Pages> 
 </Tease> 
+```
 
-Explanation of Rhythm
+
+Explanation of how beats work  
 the 4 inputs are
 1) BPM: (60 = 1 per second, 30 = 1 per 2 seconds, 120 = 2 per second)
 
